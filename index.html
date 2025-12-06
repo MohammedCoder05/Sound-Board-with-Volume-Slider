@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1 class="project-title">Sound Board with Volume Slider</h1>
+        <div class="grid-container">
+            <button data-sound="blow">Blow</button>
+            <button data-sound="clap">Clap</button>
+            <button data-sound="pop">Pop</button>
+            <button data-sound="laugh">Laugh</button>
+            <button data-sound="snare">Snare</button>
+            <button data-sound="kick">Kick</button>
+        </div>
+        <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
